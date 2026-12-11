@@ -24,7 +24,7 @@ type latestFixturesPage struct {
 				Day    int    `xpath:"replace(//text(), '^.*[^0-9](1[0-9]|[1-9])日$', '$1')"`
 			} `xpath:"//self::*"`
 			CNAME string `xpath:"replace(//self::*/@onclick, '.*(pw[0-9A-Za-z/]+).*', '$1')"`
-		} `xpath:"//div[@class='waku']/a"`
+		} `xpath:"//div[contains(concat(' ', normalize-space(@class), ' '), ' link_list ') and contains(concat(' ', normalize-space(@class), ' '), ' multi ')]/div/a"`
 	} `xpath:"//div[@id='main']/div[contains(@class, 'panel')]"`
 }
 

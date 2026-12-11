@@ -89,7 +89,7 @@ func latestFixturesPageHTML(panels ...string) string {
 
 func latestFixturesPanelHTML(monthDay string, items ...string) string {
 	return `<div class="panel"><h3 class="sub_header">` + monthDay + `</h3>` +
-		strings.Join(items, "") + `</div>`
+		`<div class="link_list multi div3 center">` + strings.Join(items, "") + `</div></div>`
 }
 
 func latestFixturesItemHTML(cname, fixture string) string {
